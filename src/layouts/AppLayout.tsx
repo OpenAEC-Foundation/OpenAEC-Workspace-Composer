@@ -44,7 +44,7 @@ export function AppLayout(props: ParentProps) {
       <div class="app-main">
         <nav class="sidebar">
           <div class="sidebar-brand">
-            <img src={openaecSymbol} alt="OpenAEC" class="sidebar-brand-logo" width="28" height="34" />
+            <img src={openaecSymbol} alt="OpenAEC" class="sidebar-brand-logo openaec-symbol" width="28" height="34" />
             <span class="sidebar-brand-name">Open<span>AEC</span></span>
           </div>
 

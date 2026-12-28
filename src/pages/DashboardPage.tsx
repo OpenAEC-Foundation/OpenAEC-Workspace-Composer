@@ -20,7 +20,7 @@ export function DashboardPage() {
       <div class="content-scroll">
         {/* Compact hero */}
         <div class="card" style={{ display: "flex", "align-items": "center", gap: "var(--sp-4)", padding: "var(--sp-4) var(--sp-5)" }}>
-          <img src={openaecSymbol} alt="OpenAEC" width="34" height="40" style={{ "flex-shrink": "0" }} />
+          <img src={openaecSymbol} alt="OpenAEC" class="openaec-symbol" width="34" height="40" style={{ "flex-shrink": "0" }} />
           <div>
             <h1 style={{ "font-family": "var(--font-heading)", "font-size": "1.25rem", "margin-bottom": "2px" }}>
               OpenAEC Workspace Composer

@@ -178,3 +178,8 @@
   width: 16px;
   height: 16px;
 }
+
+/* The OpenAEC symbol has its own version for the (default) dark theme. */
+:root:not([data-theme="light"]) .openaec-symbol {
+  content: url("../assets/openaec-symbol-on-dark.svg");
+}
